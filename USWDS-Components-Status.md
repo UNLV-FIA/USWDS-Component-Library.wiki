@@ -5,7 +5,7 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 * 🌱 In Progress: Component is currently being implemented or under review.
 * ⚪ Not Started: Component has not been selected to be implemented.
 
-### Component Status
+### Component Statuses
 
 | Component           | Status         | Notes          |
 | ------------------- |:--------------:|:--------------:|
