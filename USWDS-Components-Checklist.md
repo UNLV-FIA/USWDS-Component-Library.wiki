@@ -1,3 +1,0 @@
-# USWDS Components Checklist
-
-- [ ] Test
