@@ -18,6 +18,7 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 | [Tag](https://designsystem.digital.gov/components/tag/)                                 | ✅ Complete    |                |                             
 | [Card](https://designsystem.digital.gov/components/card/)                               | 🌱 In Progress |                |
 | [Footer](https://designsystem.digital.gov/components/footer/)                           | 🌱 In Progress |                |
+| [Icon](https://designsystem.digital.gov/components/icon/)                               | 🌱 In Progress |                |
 | [List](https://designsystem.digital.gov/components/list/)                               | 🌱 In Progress |                |
 | [Radio Buttons](https://designsystem.digital.gov/components/radio-buttons/)             | 🌱 In Progress |                |
 | [Text Input](https://designsystem.digital.gov/components/text-input/)                   | 🌱 In Progress |                |
@@ -32,7 +33,6 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 | [Form](https://designsystem.digital.gov/components/form/)                               | ⚪ Not Started |                |
 | [Header](https://designsystem.digital.gov/components/header/)                           | ⚪ Not Started |                |
 | [Icon List](https://designsystem.digital.gov/components/icon-list/)                     | ⚪ Not Started |                |
-| [Icon](https://designsystem.digital.gov/components/icon/)                               | ⚪ Not Started |                |
 | [Identifier](https://designsystem.digital.gov/components/identifier)                    | ⚪ Not Started |                |
 | [In-Page Navigation](https://designsystem.digital.gov/components/in-page-navigation/)   | ⚪ Not Started |                |
 | [Input Mask](https://designsystem.digital.gov/components/input-mask/)                   | ⚪ Not Started |                |
