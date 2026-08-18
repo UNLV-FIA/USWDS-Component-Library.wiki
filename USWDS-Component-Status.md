@@ -20,6 +20,7 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 | [Footer](https://designsystem.digital.gov/components/footer/)                           | 🌱 In Progress |                |
 | [Icon](https://designsystem.digital.gov/components/icon/)                               | 🌱 In Progress |                |
 | [List](https://designsystem.digital.gov/components/list/)                               | 🌱 In Progress |                |
+| [Process List](https://designsystem.digital.gov/components/process-list/)               | 🌱 In Progress |                |
 | [Radio Buttons](https://designsystem.digital.gov/components/radio-buttons/)             | 🌱 In Progress |                |
 | [Text Input](https://designsystem.digital.gov/components/text-input/)                   | 🌱 In Progress |                |
 | [Button Group](https://designsystem.digital.gov/components/button-group/)               | ⚪ Not Started |                |
@@ -42,7 +43,6 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 | [Memorable Date](https://designsystem.digital.gov/components/memorable-date/)           | ⚪ Not Started |                |
 | [Modal](https://designsystem.digital.gov/components/modal/)                             | ⚪ Not Started |                |
 | [Pagination](https://designsystem.digital.gov/components/pagination/)                   | ⚪ Not Started |                |
-| [Process List](https://designsystem.digital.gov/components/process-list/)               | ⚪ Not Started |                |
 | [Prose](https://designsystem.digital.gov/components/prose/)                             | ⚪ Not Started |                |
 | [Range Slider](https://designsystem.digital.gov/components/range-slider/)               | ⚪ Not Started |                | 
 | [Search](https://designsystem.digital.gov/components/search/)                           | ⚪ Not Started |                |
@@ -60,7 +60,7 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 
 ### Component Summary
 * `7` ✅ Complete
-* `5` 🌱 In Progress
-* `35` ⚪ Not Started
+* `7` 🌱 In Progress
+* `33` ⚪ Not Started
 
 `47 Total`
