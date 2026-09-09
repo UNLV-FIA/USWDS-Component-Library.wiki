@@ -59,8 +59,8 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 
 
 ### Component Summary
-* `8` ✅ Complete
-* `6` 🌱 In Progress
+* `9` ✅ Complete
+* `5` 🌱 In Progress
 * `33` ⚪ Not Started
 
 `47 Total`
