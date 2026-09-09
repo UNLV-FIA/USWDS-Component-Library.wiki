@@ -16,12 +16,12 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 | [Button](https://designsystem.digital.gov/components/button/)                           | ✅ Complete    |                |
 | [Checkbox](https://designsystem.digital.gov/components/checkbox/)                       | ✅ Complete    |                |
 | [Icon](https://designsystem.digital.gov/components/icon/)                               | ✅ Complete    |                |
+| [Process List](https://designsystem.digital.gov/components/process-list/)               | ✅ Complete    |                |
 | [Tag](https://designsystem.digital.gov/components/tag/)                                 | ✅ Complete    |                |
 | [Text Input](https://designsystem.digital.gov/components/text-input/)                   | ✅ Complete    |                |                             
 | [Card](https://designsystem.digital.gov/components/card/)                               | 🌱 In Progress |                |
 | [Footer](https://designsystem.digital.gov/components/footer/)                           | 🌱 In Progress |                |
 | [List](https://designsystem.digital.gov/components/list/)                               | 🌱 In Progress |                |
-| [Process List](https://designsystem.digital.gov/components/process-list/)               | 🌱 In Progress |                |
 | [Radio Buttons](https://designsystem.digital.gov/components/radio-buttons/)             | 🌱 In Progress |                |
 | [Button Group](https://designsystem.digital.gov/components/button-group/)               | ⚪ Not Started |                |
 | [Character Count](https://designsystem.digital.gov/components/character-count/)         | ⚪ Not Started |                |
@@ -59,8 +59,8 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 
 
 ### Component Summary
-* `9` ✅ Complete
-* `5` 🌱 In Progress
+* `10` ✅ Complete
+* `4` 🌱 In Progress
 * `33` ⚪ Not Started
 
 `47 Total`
