@@ -12,13 +12,13 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 | [Accordion](https://designsystem.digital.gov/components/accordion/)                     | ✅ Complete    |                |
 | [Alert](https://designsystem.digital.gov/components/alert/)                             | ✅ Complete    |                |
 | [Banner](https://designsystem.digital.gov/components/banner/)                           | ✅ Complete    |                |
-| [Breadcrumb](https://designsystem.digital.gov/components/breadcrumb/)                   | ✅ Complete    |                |
 | [Button](https://designsystem.digital.gov/components/button/)                           | ✅ Complete    |                |
 | [Checkbox](https://designsystem.digital.gov/components/checkbox/)                       | ✅ Complete    |                |
 | [Icon](https://designsystem.digital.gov/components/icon/)                               | ✅ Complete    |                |
 | [Process List](https://designsystem.digital.gov/components/process-list/)               | ✅ Complete    |                |
 | [Tag](https://designsystem.digital.gov/components/tag/)                                 | ✅ Complete    |                |
-| [Text Input](https://designsystem.digital.gov/components/text-input/)                   | ✅ Complete    |                |                             
+| [Text Input](https://designsystem.digital.gov/components/text-input/)                   | ✅ Complete    |                |
+| [Breadcrumb](https://designsystem.digital.gov/components/breadcrumb/)                   | 🌱 In Progress | Undergoing revision |                             
 | [Card](https://designsystem.digital.gov/components/card/)                               | 🌱 In Progress |                |
 | [Footer](https://designsystem.digital.gov/components/footer/)                           | 🌱 In Progress |                |
 | [List](https://designsystem.digital.gov/components/list/)                               | 🌱 In Progress |                |
@@ -59,8 +59,8 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 
 
 ### Component Summary
-* `10` ✅ Complete
-* `4` 🌱 In Progress
+* `9` ✅ Complete
+* `5` 🌱 In Progress
 * `33` ⚪ Not Started
 
 `47 Total`
