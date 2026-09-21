@@ -9,7 +9,6 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 
 | Component                                                                               | Status         | Notes          |
 | --------------------------------------------------------------------------------------- |:--------------:|:--------------:| 
-| [Accordion](https://designsystem.digital.gov/components/accordion/)                     | ✅ Complete    |                |
 | [Alert](https://designsystem.digital.gov/components/alert/)                             | ✅ Complete    |                |
 | [Banner](https://designsystem.digital.gov/components/banner/)                           | ✅ Complete    |                |
 | [Button](https://designsystem.digital.gov/components/button/)                           | ✅ Complete    |                |
@@ -18,6 +17,7 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 | [Process List](https://designsystem.digital.gov/components/process-list/)               | ✅ Complete    |                |
 | [Tag](https://designsystem.digital.gov/components/tag/)                                 | ✅ Complete    |                |
 | [Text Input](https://designsystem.digital.gov/components/text-input/)                   | ✅ Complete    |                |
+| [Accordion](https://designsystem.digital.gov/components/accordion/)                     | 🌱 In Progress | Undergoing revision |    
 | [Breadcrumb](https://designsystem.digital.gov/components/breadcrumb/)                   | 🌱 In Progress | Undergoing revision |                             
 | [Card](https://designsystem.digital.gov/components/card/)                               | 🌱 In Progress |                |
 | [Footer](https://designsystem.digital.gov/components/footer/)                           | 🌱 In Progress |                |
@@ -59,8 +59,8 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 
 
 ### Component Summary
-* `9` ✅ Complete
-* `5` 🌱 In Progress
+* `8` ✅ Complete
+* `6` 🌱 In Progress
 * `33` ⚪ Not Started
 
 `47 Total`
