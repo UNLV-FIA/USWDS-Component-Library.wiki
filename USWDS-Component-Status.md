@@ -18,8 +18,8 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 | [Process List](https://designsystem.digital.gov/components/process-list/)               | ✅ Complete    |                |
 | [Tag](https://designsystem.digital.gov/components/tag/)                                 | ✅ Complete    |                |
 | [Text Input](https://designsystem.digital.gov/components/text-input/)                   | ✅ Complete    |                |
-| [Accordion](https://designsystem.digital.gov/components/accordion/)                     | 🌱 In Progress | Undergoing revision |    
-| [Breadcrumb](https://designsystem.digital.gov/components/breadcrumb/)                   | 🌱 In Progress | Undergoing revision |                             
+| [Accordion](https://designsystem.digital.gov/components/accordion/)                     | ✅ Complete    |                |    
+| [Breadcrumb](https://designsystem.digital.gov/components/breadcrumb/)                   | ✅ Complete    |                |                             
 | [Card](https://designsystem.digital.gov/components/card/)                               | 🌱 In Progress |                |
 | [List](https://designsystem.digital.gov/components/list/)                               | 🌱 In Progress |                |
 | [Radio Buttons](https://designsystem.digital.gov/components/radio-buttons/)             | 🌱 In Progress |                |
