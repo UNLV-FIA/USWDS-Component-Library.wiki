@@ -17,7 +17,7 @@ This page tracks the implementation progress of the [U.S. Web Design System (USW
 | [Icon](https://designsystem.digital.gov/components/icon/)                               | ✅ Complete    |                |
 | [Process List](https://designsystem.digital.gov/components/process-list/)               | ✅ Complete    |                |
 | [Tag](https://designsystem.digital.gov/components/tag/)                                 | ✅ Complete    |                |
-| [Text Input](https://designsystem.digital.gov/components/text-input/)                   | ✅ Complete    |                |
+| [Text Input](https://designsystem.digital.gov/components/text-input/)                   | ✅ Complete    | Needs more work to support more attributes |
 | [Accordion](https://designsystem.digital.gov/components/accordion/)                     | ✅ Complete    |                |    
 | [Breadcrumb](https://designsystem.digital.gov/components/breadcrumb/)                   | ✅ Complete    |                |                             
 | [Card](https://designsystem.digital.gov/components/card/)                               | 🌱 In Progress |                |
